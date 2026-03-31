@@ -118,9 +118,11 @@ syntax keyword hapParam spread-checks                    skipwhite nextgroup=hap
 syntax keyword hapParam ssl-engine
 syntax keyword hapParam ssl-default-bind-ciphers         skipwhite nextgroup=hapString
 syntax keyword hapParam ssl-default-bind-ciphersuites    skipwhite nextgroup=hapString
+syntax keyword hapParam ssl-default-bind-curves          skipwhite nextgroup=hapString
 syntax keyword hapParam ssl-default-bind-options         skipwhite nextgroup=hapSslDefaultOptions
 syntax keyword hapParam ssl-default-server-ciphers       skipwhite nextgroup=hapString
 syntax keyword hapParam ssl-default-server-ciphersuites  skipwhite nextgroup=hapString
+syntax keyword hapParam ssl-default-server-curves        skipwhite nextgroup=hapString
 syntax keyword hapParam ssl-default-server-options       skipwhite nextgroup=hapSslDefaultOptions
 syntax keyword hapParam ssl-dh-param-file                skipwhite nextgroup=hapPath
 syntax keyword hapParam ssl-load-extra-files             skipwhite nextgroup=hapSslExtra
