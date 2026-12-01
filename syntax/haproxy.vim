@@ -77,6 +77,7 @@ syntax keyword hapParam issuers-chain-path               skipwhite nextgroup=hap
 syntax keyword hapParam log                              skipwhite nextgroup=hapLogGlobal,hapIPaddr
 syntax keyword hapParam log-tag                          skipwhite nextgroup=hapString
 syntax keyword hapParam log-send-hostname                skipwhite nextgroup=hapString
+syntax keyword hapParam lua-load-per-thread              skipwhite nextgroup=hapPath
 syntax keyword hapParam lua-load                         skipwhite nextgroup=hapPath
 syntax keyword hapParam lua-prepend-path
 syntax keyword hapParam master-worker                    skipwhite nextgroup=hapMwParam
@@ -144,6 +145,7 @@ syntax keyword hapParam tune.http.logurilen              skipwhite nextgroup=hap
 syntax keyword hapParam tune.http.maxhdr                 skipwhite nextgroup=hapNumber
 syntax keyword hapParam tune.idletimer                   skipwhite nextgroup=hapTimeout
 syntax keyword hapParam tune.listener.multi-queue        skipwhite nextgroup=hapBool
+syntax keyword hapParam tune.lua.bool-sample-conversion  skipwhite nextgroup=hapString
 syntax keyword hapParam tune.lua.forced-yield            skipwhite nextgroup=hapNumber
 syntax keyword hapParam tune.lua.maxmem                  skipwhite nextgroup=hapNumber
 syntax keyword hapParam tune.lua.session-timeout         skipwhite nextgroup=hapTimeout
